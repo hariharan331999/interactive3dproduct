@@ -1,0 +1,14 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor & OS
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Original duplicate GLB archive (models are served from public/models/)
+Tent_glb (1)/
